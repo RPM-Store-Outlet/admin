@@ -30,7 +30,7 @@ function EmailTest({ orderEmail }) {
     <div className="space-y-3 rounded-lg border border-gray-200 bg-gray-50 p-4">
       {status.configured ? (
         <p className="text-sm">
-          <span className="font-semibold text-emerald-700">● Email is set up.</span> Emails are sent from{" "}
+          <span className="font-semibold text-emerald-700">● Email is set up{status.via ? ` (${status.via})` : ""}.</span> Emails are sent from{" "}
           <span className="font-mono">{status.from}</span>.
         </p>
       ) : (
